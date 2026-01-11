@@ -1,0 +1,20 @@
+.body
+{
+    padding: 0;
+}
+
+.thri
+{
+    display: flex;
+    justify-content: center;
+    align-items: center;
+}
+.thri fieldset
+{
+    background-color: rgb(237, 249, 248);
+}
+.hr
+{
+    background-color: rgb(21, 152, 142);
+
+}

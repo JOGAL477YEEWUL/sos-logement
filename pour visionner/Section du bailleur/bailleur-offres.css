@@ -1,0 +1,11 @@
+.thri
+{
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    
+}
+.thri fieldset
+{
+    background-color: azure;
+}

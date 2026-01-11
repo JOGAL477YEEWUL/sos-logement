@@ -1,0 +1,93 @@
+<!DOCTYPE html>
+
+<html>
+    <body>
+        <meta charset="ulf-8">
+        <meta name="viewport" content="width=device-width,initial-scale=1">
+        <title>SECTION DU BAILLEUR-offres</title>
+        <link rel="icon" href="S.O.S LOGEMENT.png">
+        <link rel="stylesheet" href="bailleur-offres.css" type="text/css">
+    </body>
+    <head>
+                                <!-- الأول -->
+        <div class="one">
+            <h1>Quelle Offres avez-vous?</h1>
+        </div>
+                                <!-- الثاني -->
+        <div class="tow">
+            <p>Un Mot de "Bienvenue"</p>
+        
+        </div>
+                                <!-- الثالث -->
+        <div class="thri">
+            <form>
+                <!-- 
+                الاسم، البريد، رقم الجوال.
+                يكونون ثوابت أي لا يتغيير مطلقًا
+                -->
+                <fieldset>
+                    <legend>Donné enregistrée</legend>
+
+                    <label>Nom et prénom</label>
+                    <input type="text" name="name" value="leur Nom fixe (automatique)" readonly>
+                    <br>
+                    <br>
+                    <label>E-mail</label>
+                    <input type="email" name="email" value="leur Nom fixe (automatique)" readonly>
+                    <br>
+                    <br>
+                    <label>Numéro de Téléphone</label>
+                    <input type="tel" name="Téléphone" value="leur Nom fixe (automatique)" readonly>
+                </fieldset>
+                <br>
+                <br>
+                <fieldset>
+                    <legend>OFFRES</legend>
+
+                    <label>CHOISISSEZ</label><br><br>
+                    <input type="radio" name="la maison est:" value="maison familiale">maison familiale<br>
+                    <input type="radio" name="la maison est:" value="Appartement">Appartement<br>
+                    <input type="radio" name="la maison est:" value="Chambre">Chambre<br>
+                    <input type="radio" name="la maison est:" value="Colocation">Colocation<br>
+                    <input type="radio" name="la maison est:" value="Location temporaire">Location temporaire<br>
+                    <input type="radio" name="la maison est:" value="Offres spéciales">Offres spéciales<br>
+                    <input type="radio" name="la maison est:" value="maison en vendre">maison en vendre<br>                    
+                    <br>
+                    <br>
+                    <label>Photos ou vidio exterieurments</label >
+                    <input type="file" required>
+                    <br>    
+                    <br>                
+                    <label>Photos ou vidio interieurments</label>
+                    <input type="file" required> 
+                    <br>
+                    <br>
+                    <lebel>Localisation</lebel>
+                    <input type="text" name="Localisation" required><br><br>
+                    <p>Nombre de:</p>
+                    <br>
+                    <label>Chambres:</label>
+                    <input type="tel" name="Chambres" required><br><br>
+                    <label>Coisine:</label>
+                    <input type="tel" name="Coisine" required><br><br>
+                    <label>S.D.B:</label>
+                    <input type="tel" name="S.D.B" required><br><br>
+                    <label>Salon:</label>
+                    <input type="tel" name="Salon" required><br><br>
+                    <br>
+                    <br>
+                    <label>Description</label><br><br>
+                    <textarea cols="50" rows="10"></textarea>
+                    <br>
+                    <br>
+                    <label>prix</label>
+                    <input type="text" name="prix" placeholder="CFA SEULMENT" required>
+                </fieldset>
+                <br>
+                <br>
+                <input type="submit" value="ENVOYER">
+                
+            </form>
+        </div>
+    </head>
+</html>
