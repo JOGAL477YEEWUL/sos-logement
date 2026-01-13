@@ -1,0 +1,59 @@
+<!DOCTYPE html>
+
+<html>
+    <body>
+        <meta charset="ulf-8">
+        <meta name="viewport" content="width=device-width,initial-scale=1">
+        <title>Demende un logement</title>
+        <link rel="icon" href="S.O.S LOGEMENT.png">
+        <link rel="stylesheet" href="Demende-logement.css" type="text/css">
+    </body>
+    <head>
+                    <!-- مقسمة على حسب الـ "div" -->
+
+
+                                     <!-- الأول -->
+        <!-- الشريط العلوي -->
+        <div class="one">
+            <img src="S.O.S LOGEMENT.png" alt="S.O.S LOGEMENT" width="90px" height="90">
+            <!-- بقي الموقع ومواقعنا التواصلية وزر تسجيل الدخول. -->
+        </div>
+
+                                       <!-- الثاني -->
+
+        <!-- أقسام الموقع "الشريط الذي فيه الأقسام" -->
+        <div class="tow" >
+            <button onclick="window.location.href='page-accueil.html'">Accueil</button>
+            <button name="Logements" value="Logements"><p>Logements</p></button>
+            <button name="terrain" value="terrain"><p>terrain</p></button>         
+            <button name="Actualités" value="Actualités"><p>Actualités</p></button>
+            <button onclick="window.location.href='Contactez-nous.html'">Contactez-nous</button>
+            <button  onclick="window.location.href='Section-du-bailleur-justification.html'">Section du propriéteur</button>
+        </div>
+
+        <div class="one">
+            <form>
+                <fieldset>
+                    <legend>Demende</legend>
+
+                    <label>Nom</label>
+                    <input type="text" name="Nom" placeholder="votre Nom" required><br><br>
+                    <label>prénom</label>
+                    <input type="text" name="prénom" placeholder="votre prénom" required><br><br>
+                    <label>E-mail</label>
+                    <input type="email" name="email" placeholder="Exemple@tondomaine.com" required><br><br>  
+                    <label>Téléphone</label>
+                    <input type="tel" name="tel" placeholder="Ex: 70 000 00 00" required><br><br>  
+                    <label>Nom du maison:</label>
+                    <input type="text" name="Nom du Maison" required><br><br> 
+                    <label>Que vous voulez nous Noté (facultatif)</label><br><br>
+                    <textarea rows="10" cols="50"></textarea>                             
+                </fieldset>
+                <br>
+                <br>
+            <!-- يرسل إلى بريدنا نحن أصحاب المشروع -->
+                <input type="submit" value="Demender">
+            </form>
+        </div>
+    </head>
+</html>

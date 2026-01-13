@@ -1,0 +1,271 @@
+/* مقسمة على حسب الـ "div"  */
+
+
+                        /* الأول */
+/* الشعار ومواقعنا التواصلية وزر تسجيل الدخول والتواصل معنا */
+.one
+{
+    background-color: rgb(255, 255, 255);
+    height:100px;
+}
+
+                    /* الثاني  */
+
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+     
+}
+
+.tow {
+    background-color: rgb(184, 44, 44);
+    display: flex;
+    height: 40px;
+    
+}
+
+.tow button {
+    flex: 1;              /* السر هنا 🔥 */
+    background-color: rgb(184, 44, 44);
+    border: none;
+    color: rgb(250, 251, 252);
+    font-size: 14px;
+    cursor: pointer;
+    width: 100%;
+}
+
+.tow button:hover {
+    background-color: rgb(150, 30, 30);
+}
+
+
+
+                    /* الثالث */
+
+.thri 
+{
+
+    display:flex;
+    height: 500px;
+    text-align: center;
+    font-size: 18px;
+    line-height: 80px;
+    align-items:center;
+    justify-content:center;
+    height: 500px;
+}
+
+.thri video
+{
+    position:absolute;
+    width:100%;
+    height:100%;
+    object-fit:cover;
+    transform: translate(-50, -50);
+    z-index:-1;
+}
+
+.thri button
+{
+    background-color: aliceblue;
+    border-radius: 12px;
+    overflow: hidden;
+    height: 30px;
+    width: 100px;
+}
+
+                    /* الرابع */
+
+.box 
+{
+    height: 100vh;
+    display: flex;        /* يقسم يمين ويسار */
+    box-shadow: 0 0 10px rgba(0,0,0,0.2);
+    
+    
+}
+
+
+
+    /* نصف الصورة */
+.box-left 
+{
+    flex: 1;              /* 50% */
+    margin: 12px;
+    padding: 0;
+}
+
+/* لماذا لم ينفذ الأوامر بع إدخالها. chtgpt */
+.box-left img
+{
+    border-radius: 12px;
+    overflow: hidden;
+    width: 100%;
+}
+
+    /* نصف المحتوى */
+.box-right
+{
+    flex: 1;              /* 50% */
+    height: 100%;
+    display: flex;
+    flex-direction: column;   /* ترتيب عمودي داخل النصف */
+    justify-content: center;
+    align-items:center ;
+    text-align: center;
+    padding: 5px ;
+    margin: 12px;
+    
+}
+.box-right h1
+.box-right p
+{
+    margin-bottom:15px;
+}
+
+.logo
+{
+    width: 200px;
+    height:200px;
+    margin-bottom: 10px;
+}
+
+                        /* الخامس */
+
+    /* هنا ميزات الصورة المفسمة إلى خمسة أقسام. */
+* {
+    
+    box-sizing: border-box;
+    margin: 0;
+    padding: 0;
+    font-family: Arial, sans-serif;
+}
+
+.container {
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+    gap: 15px; 
+    padding: 20px;
+    height: 120vh;
+}
+
+/* اليسار */
+.left {
+    position: relative;
+    border-radius: 10px;
+    overflow: hidden;
+}
+
+.big-card img {
+    width: 100%;
+    height: 100%;
+    object-fit: cover;
+}
+
+.big-card h2 {
+    position: absolute;
+    top: 20px;
+    left: 20px;
+    color: white;
+    font-size: 32px;
+    text-shadow: 0 2px 5px rgba(0,0,0,0.6);
+}
+
+/* اليمين */
+.right {
+    
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+    gap: 15px;
+}
+
+.card {
+    height: 100%;
+    width: 100%;
+    position: relative;
+    border-radius: 10px;
+    overflow: hidden;
+}
+
+.card img {
+    width: 100%;
+    height: 100%;
+    object-fit: cover;
+}
+
+.card h2 {
+    position: absolute;
+    top: 15px;
+    left: 15px;
+    color: white;
+    font-size: 22px;
+    text-shadow: 0 2px 5px rgba(0,0,0,0.6);
+}
+
+                        /* السادس */
+
+.six
+{
+    background-image: url(tds\ \(1000\ x\ 500\ بيكسل\)\ \(1400\ x\ 500\ بيكسل\).png);
+    background-repeat: no-repeat;
+    font-size: 25px;
+    display:flex;
+    flex-direction:column;
+    height: 250px;
+    line-height: 50px;
+    text-align: center;
+    align-items:center;
+    justify-content:center;
+    
+    
+}
+.six button
+{
+    border-radius: 12px;
+    height: 30px;
+    width: 130px;
+}
+
+                         /* السابع */
+
+.seiven
+{
+    height:100vh;
+    display: flex;
+    flex-direction:column;
+    justify-content:center;
+    align-items: center;
+    text-align: center;
+    
+
+}
+.seiven h1 
+{
+    display:flex;
+    justify-content:center;
+    line-height: 45px;
+    padding: 5px;
+    align-items:center;
+    text-align:center;
+    font-family: Times ;
+    
+}
+.seiven p
+{
+    line-height: 50px;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    margin-top: 30px;
+    margin-left: 70px;
+    margin-right: 70px;
+    text-align: center;
+    font-size: 25px;
+    font-family: Times ;
+
+}
+.height{
+    height: 50vh;
+    background-color: rgb(184, 44, 44);
+}

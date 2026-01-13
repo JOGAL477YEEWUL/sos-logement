@@ -1,0 +1,70 @@
+/* مقسمة على حسب الـ "div"  */
+
+
+                        /* الأول */
+/* الشعار ومواقعنا التواصلية وزر تسجيل الدخول والتواصل معنا */
+.one
+{
+    background-color: rgb(255, 255, 255);
+    height:100px;
+}
+
+                    /* الثاني  */
+
+* {
+   
+    box-sizing: border-box;
+     
+}
+
+.tow {
+    background-color: rgb(184, 44, 44);
+    display: flex;
+    height: 40px;
+    
+}
+
+.tow button {
+    flex: 1;              /* السر هنا 🔥 */
+    background-color: rgb(184, 44, 44);
+    border: none;
+    color: rgb(250, 251, 252);
+    font-size: 14px;
+    cursor: pointer;
+    width: 100%;
+}
+
+.tow button:hover {
+    background-color: rgb(150, 30, 30);
+}
+/* ---------------------------------------------- */
+.thri
+{
+    height: 90px;
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    margin-left: 40px;
+}
+.for{
+    height: 50px;
+    font-size: 20px;
+}
+
+.five
+{
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    padding:50px;
+}
+.five fieldset
+{
+    background-color: rgb(237, 249, 248);
+    width: 500px;
+}
+.hr
+{
+    background-color: rgb(21, 152, 142);
+
+}
